@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel DevOps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Painel DevOps</h1>
+
+        <div class="card">
+            <h2>Healthcheck</h2>
+            <p id="status">Sistema Online ✅</p>
+        </div>
+
+        <div class="card">
+            <h2>Logs</h2>
+            <button onclick="gerarLog()">Gerar Log</button>
+            <ul id="logs"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Observabilidade</h2>
+            <p>Total de logs: <span id="contador">0</span></p>
+        </div>
+
+        <div class="card">
+            <h2>Deploy</h2>
+            <button onclick="deploy()">Nova Versão</button>
+            <p id="versao">Versão 1.0</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
